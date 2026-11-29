@@ -1,0 +1,480 @@
+[
+ {
+  "name": "analise-disco",
+  "description": "Raio-X e limpeza do disco do macOS — descobre o que ocupa espaço (inclusive o \"System Data\"/\"Dados do Sistema\" que o Ajustes não explica), aponta culpados conhecidos (índice do Spotlight inchado, node_modules de worktrees, caches, mídia do WhatsApp, modelos de IA baixados por apps, simuladores) e limpa com segurança. Use quando o disco estiver cheio, o \"System Data\" estiver enorme, o usuário pensar em formatar o Mac, pedir para \"ver o espaço\", \"limpar o disco\", \"o que está ocupando\" ou rodar a revisão periódica de espaço.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "ask-matt",
+  "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "bambu-a1",
+  "description": "Bambu Lab A1 3D printing toolkit — inspect 3MF/STL files, count how many copies fit (bed packing and Z stacking), build stacked 3MF files with a separating gap, and slice locally with the Bambu Studio CLI to get real print time and grams. Use whenever the user mentions their Bambu A1, a .3mf/.stl to print, how many pieces fit on the plate, stacking prints on Z, print time or filament use, or slicing.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "capcut-apresentacao",
+  "description": "Edição de vídeo 16:9 de uma gravação de chamada (Google Meet/Zoom) em que alguém apresenta slides, montada e exportada no CapCut — slides limpos em tela, apresentador recortado em círculo no canto, cortes de trechos, remoção de silêncios com vídeo/áudio/legenda sincronizados, cartões com bullets nos trechos sem slide, abertura e encerramento. Use quando pedirem para editar a gravação de uma apresentação/reunião/call, \"transformar o Meet em vídeo\", \"deixar o apresentador no canto\", \"remover silêncios sincronizando legenda\", ou mandarem uma gravação de tela + PDF de slides. Para vídeo vertical (Reels/TikTok) use reel-pipeline; para os comandos do CapCut, capcut-kit.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "capcut-kit",
+  "description": "Drive CapCut on macOS from the CLI - build/edit drafts by writing their JSON directly (replay, add-overlay, add-text, graphics, transform, keyframe) and drive the open editor via the accessibility tree (open, seek, split, trim, play, export, shot). Use whenever the user wants to edit video in CapCut, assemble a cut from an EDL/cuts.json, add captions or overlays to a draft, or export a CapCut project.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "caveman",
+  "description": "Ultra-compressed communication mode. Cuts token usage ~75% by speaking like caveman while keeping full technical accuracy. Supports intensity levels: lite, full (default), ultra, wenyan-lite, wenyan-full, wenyan-ultra. Use when user says \"caveman mode\", \"talk like caveman\", \"use caveman\", \"less tokens\", \"be brief\", or invokes /caveman. Also auto-triggers when token efficiency is requested.",
+  "author": "juliusbrussee",
+  "source": "https://github.com/juliusbrussee/caveman",
+  "license": "Apache-2.0",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "chief-of-staff",
+  "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "claude-handoff",
+  "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "code-review",
+  "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "codebase-design",
+  "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "diagnosing-bugs",
+  "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "domain-modeling",
+  "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "find-skills",
+  "description": "Helps users discover and install agent skills when they ask questions like \"how do I do X\", \"find a skill for X\", \"is there a skill that can...\", or express interest in extending capabilities. This skill should be used when the user is looking for functionality that might exist as an installable skill.",
+  "author": "vercel-labs",
+  "source": "https://github.com/vercel-labs/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "frontend-design",
+  "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.",
+  "author": "anthropics",
+  "source": "https://github.com/anthropics/skills",
+  "license": "Apache-2.0",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "git-guardrails-claude-code",
+  "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D, etc.) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "graphify",
+  "description": "any input (code, docs, papers, images, videos) to knowledge graph. Use when user asks any question about a codebase, documents, or project content - especially if graphify-out/ exists, treat the question as a /graphify query.",
+  "author": "safishamsi",
+  "source": "https://github.com/safishamsi/graphify",
+  "license": "Apache-2.0",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "grill-me",
+  "description": "A relentless interview to sharpen a plan or design.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "grill-with-docs",
+  "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "grilling",
+  "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "handoff",
+  "description": "Compact the current conversation into a handoff document for another agent to pick up.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "implement",
+  "description": "Implement a piece of work based on a spec or set of tickets.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "implement-spec",
+  "description": "Implement the result of /to-spec and /to-tickets in code.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "improve-codebase-architecture",
+  "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "loop-me",
+  "description": "Grill me about specs for the workflows I want to build, within this workspace.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "migrate-to-shoehorn",
+  "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "nextjs-react-typescript",
+  "description": "Expert in TypeScript, Node.js, Next.js App Router, React, Shadcn UI, Radix UI and Tailwind",
+  "author": "mindrally",
+  "source": "https://github.com/mindrally/skills",
+  "license": "Apache-2.0",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "obsidian-sync",
+  "description": "Atualiza o Segundo Cérebro do usuário no Obsidian (~/Documents/Obsidian Vault) com o que aconteceu nas sessões do Claude Code desde a última sincronização — decisões técnicas (ADR), bugs resolvidos e pendências de cada projeto, mais scripts Python genéricos para o Toolkit-Python. Use quando pedirem para sincronizar/atualizar o Obsidian, as notas dos projetos ou o segundo cérebro, ou quando a tarefa agendada diária chamar.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "pr",
+  "description": "Use when writing a PR body.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "prototype",
+  "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "reel-pipeline",
+  "description": "Produz vídeo vertical 9:16 para Instagram e TikTok a partir de material bruto de cliente — locução, filmagem de celular, fotos antes/depois — usando CapCut (via capcut-kit), ffmpeg e Remotion. Cobre corte de locução, conversão de HDR, normalização de brilho, enquadramento, sobreposições gráficas, capa, legenda e configuração de exportação. Use sempre que aparecer edição de vídeo, Reels, TikTok, corte de locução, antes/depois, cor lavada, vídeo escuro, piscando, tarja preta, achatamento de imagem, logo em vídeo, capa de Reels, ou exportação que não sobe para o Instagram — mesmo que o pedido seja só \"edita esse vídeo\" ou mencione só o CapCut.",
+  "author": "julioflima",
+  "source": "https://github.com/julioflima/skills",
+  "license": "MIT",
+  "own": true,
+  "copied": true
+ },
+ {
+  "name": "research",
+  "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "retro",
+  "description": "Conduct a retrospective on a coding session.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "ruby-rails",
+  "description": "Expert in Ruby and Rails development with conventions and best practices",
+  "author": "mindrally",
+  "source": "https://github.com/mindrally/skills",
+  "license": "Apache-2.0",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "scaffold-exercises",
+  "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "setup-matt-pocock-skills",
+  "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "setup-pre-commit",
+  "description": "Set up Husky pre-commit hooks with lint-staged (Prettier), type checking, and tests in the current repo. Use when user wants to add pre-commit hooks, set up Husky, configure lint-staged, or add commit-time formatting/typechecking/testing.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "setup-ts-deep-modules",
+  "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "software-factory",
+  "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "tailwind-v4-shadcn",
+  "description": "Production-tested setup for Tailwind CSS v4 with shadcn/ui, Vite, and React. Use when: initializing React projects with Tailwind v4, setting up shadcn/ui, implementing dark mode, debugging CSS variable issues, fixing theme switching, migrating from Tailwind v3, or encountering color/theming problems. Covers: @theme inline pattern, CSS variable architecture, dark mode with ThemeProvider, component composition, vite.config setup, common v4 gotchas, and production-tested patterns. Keywords: Tailwind v4, shadcn/ui, @tailwindcss/vite, @theme inline, dark mode, CSS variables, hsl() wrapper, components.json, React theming, theme switching, colors not working, variables broken, theme not applying, @plugin directive, typography plugin, forms plugin, prose class, @tailwindcss/typography, @tailwindcss/forms",
+  "author": "secondsky",
+  "source": "https://github.com/secondsky/claude-skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "tdd",
+  "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "teach",
+  "description": "Teach the user a new skill or concept, within this workspace.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "to-questionnaire",
+  "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "to-spec",
+  "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "to-tickets",
+  "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "triage",
+  "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "wait-what",
+  "description": "Stop. That last message did not land: re-pitch it.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "wayfinder",
+  "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "wizard",
+  "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "writing-beats",
+  "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "writing-for-agents",
+  "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "writing-fragments",
+  "description": "Writing, explore: mine raw fragments, no structure yet.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "writing-shape",
+  "description": "Writing, exploit: shape raw material into an article, paragraph by paragraph.",
+  "author": "mattpocock",
+  "source": "https://github.com/mattpocock/skills",
+  "license": "MIT",
+  "own": false,
+  "copied": true
+ },
+ {
+  "name": "typescript-react-reviewer",
+  "description": "Expert code reviewer for TypeScript + React 19 applications (anti-patterns, state management, useEffect abuse).",
+  "author": "dotneet",
+  "source": "https://github.com/dotneet/claude-code-marketplace",
+  "license": "sem licença (instale do autor)",
+  "own": false,
+  "copied": false,
+  "install": "npx skills add dotneet/claude-code-marketplace --skill typescript-react-reviewer"
+ }
+]
